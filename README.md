@@ -8,9 +8,9 @@ Works in Chrome, Edge and Firefox, with nothing to install. You can also downloa
 
 ## What you need
 
-Nothing to start: the page opens with the studio's own animals. To export, or to use the species of Anthro Survivors, click *Load Anthro Survivors Models* in the Parts tab and choose the folder of your own copy from the Steam Workshop. Its files are not in this page, and your browser remembers them.
+Nothing: the page opens with the studio's own animals, and exports them with its own body and skeleton. To use the species of Anthro Survivors too, click *Load Anthro Survivors Models* in the Parts tab and choose the folder of your own copy from the Steam Workshop. Its files are not in this page, and your browser remembers them.
 
-Each character exports as a `.zip` with its mod folder inside. Extract it into `%USERPROFILE%\Zomboid\mods`, and enable it together with Anthro Survivors.
+Each character exports as a `.zip` with its mod folder inside. Extract it into `%USERPROFILE%\Zomboid\mods`, and enable it together with Anthro Survivors, which the characters still need in the game.
 
 ## Credits
 

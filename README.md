@@ -16,4 +16,8 @@ Each character exports as a `.zip` with its mod folder inside. Extract it into `
 
 Anthro Survivors is by Wolf and Jackal. This is a separate, free fan project. [Their terms](https://wolfjackal.dev/projects/project-zomboid/anthro-survivors/mod-creator/#instructions) apply to characters made from their models.
 
+## License
+
+Free to use, share and change for noncommercial purposes. You may also sell characters that you design with it, including commissions; selling the studio, or anything else that contains its models or textures, needs permission. The models and textures are under CC BY-NC 4.0 and the code is under PolyForm Noncommercial 1.0.0: see [LICENSE.md](LICENSE.md). That does not cover the models and textures of Anthro Survivors, which are not in this page.
+
 This repository holds only the finished page.
